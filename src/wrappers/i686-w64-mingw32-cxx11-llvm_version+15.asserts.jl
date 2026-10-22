@@ -4,30 +4,29 @@ export llc, lli, lli_child_target, llvm_FileCheck, llvm_PerfectShuffle, llvm_Uni
 using Zlib_jll
 using libLLVM_jll
 JLLWrappers.@generate_wrapper_header("LLVM_utils_unified")
+JLLWrappers.@declare_executable_product(llvm_bugpoint)
+JLLWrappers.@declare_executable_product(llvm_count)
+JLLWrappers.@declare_executable_product(llvm_diagtool)
+JLLWrappers.@declare_executable_product(llvm_FileCheck)
+JLLWrappers.@declare_executable_product(llvm_find_all_symbols)
 JLLWrappers.@declare_executable_product(llc)
 JLLWrappers.@declare_executable_product(lli)
 JLLWrappers.@declare_executable_product(lli_child_target)
-JLLWrappers.@declare_executable_product(llvm_FileCheck)
-JLLWrappers.@declare_executable_product(llvm_PerfectShuffle)
-JLLWrappers.@declare_executable_product(llvm_UnicodeNameMappingGenerator)
 JLLWrappers.@declare_executable_product(llvm_addr2line)
 JLLWrappers.@declare_executable_product(llvm_ar)
 JLLWrappers.@declare_executable_product(llvm_as)
 JLLWrappers.@declare_executable_product(llvm_bcanalyzer)
 JLLWrappers.@declare_executable_product(llvm_bitcode_strip)
-JLLWrappers.@declare_executable_product(llvm_bugpoint)
-JLLWrappers.@declare_executable_product(llvm_c_test)
 JLLWrappers.@declare_executable_product(llvm_cat)
 JLLWrappers.@declare_executable_product(llvm_cfi_verify)
-JLLWrappers.@declare_executable_product(llvm_count)
 JLLWrappers.@declare_executable_product(llvm_cov)
+JLLWrappers.@declare_executable_product(llvm_c_test)
 JLLWrappers.@declare_executable_product(llvm_cvtres)
 JLLWrappers.@declare_executable_product(llvm_cxxdump)
 JLLWrappers.@declare_executable_product(llvm_cxxfilt)
 JLLWrappers.@declare_executable_product(llvm_cxxmap)
 JLLWrappers.@declare_executable_product(llvm_debuginfod)
 JLLWrappers.@declare_executable_product(llvm_debuginfod_find)
-JLLWrappers.@declare_executable_product(llvm_diagtool)
 JLLWrappers.@declare_executable_product(llvm_diff)
 JLLWrappers.@declare_executable_product(llvm_dis)
 JLLWrappers.@declare_executable_product(llvm_dlltool)
@@ -35,7 +34,6 @@ JLLWrappers.@declare_executable_product(llvm_dwarfdump)
 JLLWrappers.@declare_executable_product(llvm_dwarfutil)
 JLLWrappers.@declare_executable_product(llvm_dwp)
 JLLWrappers.@declare_executable_product(llvm_extract)
-JLLWrappers.@declare_executable_product(llvm_find_all_symbols)
 JLLWrappers.@declare_executable_product(llvm_gsymutil)
 JLLWrappers.@declare_executable_product(llvm_ifs)
 JLLWrappers.@declare_executable_product(llvm_install_name_tool)
@@ -51,17 +49,14 @@ JLLWrappers.@declare_executable_product(llvm_mc)
 JLLWrappers.@declare_executable_product(llvm_mca)
 JLLWrappers.@declare_executable_product(llvm_ml)
 JLLWrappers.@declare_executable_product(llvm_modextract)
-JLLWrappers.@declare_executable_product(llvm_modularize)
 JLLWrappers.@declare_executable_product(llvm_mt)
 JLLWrappers.@declare_executable_product(llvm_nm)
-JLLWrappers.@declare_executable_product(llvm_not)
-JLLWrappers.@declare_executable_product(llvm_obj2yaml)
 JLLWrappers.@declare_executable_product(llvm_objcopy)
 JLLWrappers.@declare_executable_product(llvm_objdump)
 JLLWrappers.@declare_executable_product(llvm_opt_report)
 JLLWrappers.@declare_executable_product(llvm_otool)
 JLLWrappers.@declare_executable_product(llvm_pdbutil)
-JLLWrappers.@declare_executable_product(llvm_pp_trace)
+JLLWrappers.@declare_executable_product(llvm_PerfectShuffle)
 JLLWrappers.@declare_executable_product(llvm_profdata)
 JLLWrappers.@declare_executable_product(llvm_profgen)
 JLLWrappers.@declare_executable_product(llvm_ranlib)
@@ -71,12 +66,9 @@ JLLWrappers.@declare_executable_product(llvm_readobj)
 JLLWrappers.@declare_executable_product(llvm_reduce)
 JLLWrappers.@declare_executable_product(llvm_remark_size_diff)
 JLLWrappers.@declare_executable_product(llvm_rtdyld)
-JLLWrappers.@declare_executable_product(llvm_sancov)
-JLLWrappers.@declare_executable_product(llvm_sanstats)
 JLLWrappers.@declare_executable_product(llvm_sim)
 JLLWrappers.@declare_executable_product(llvm_size)
 JLLWrappers.@declare_executable_product(llvm_split)
-JLLWrappers.@declare_executable_product(llvm_split_file)
 JLLWrappers.@declare_executable_product(llvm_stress)
 JLLWrappers.@declare_executable_product(llvm_strings)
 JLLWrappers.@declare_executable_product(llvm_strip)
@@ -85,14 +77,47 @@ JLLWrappers.@declare_executable_product(llvm_tapi_diff)
 JLLWrappers.@declare_executable_product(llvm_tblgen)
 JLLWrappers.@declare_executable_product(llvm_tli_checker)
 JLLWrappers.@declare_executable_product(llvm_undname)
-JLLWrappers.@declare_executable_product(llvm_verify_uselistorder)
 JLLWrappers.@declare_executable_product(llvm_windres)
 JLLWrappers.@declare_executable_product(llvm_xray)
+JLLWrappers.@declare_executable_product(llvm_modularize)
+JLLWrappers.@declare_executable_product(llvm_not)
+JLLWrappers.@declare_executable_product(llvm_obj2yaml)
+JLLWrappers.@declare_executable_product(opt)
+JLLWrappers.@declare_executable_product(llvm_pp_trace)
+JLLWrappers.@declare_executable_product(llvm_sancov)
+JLLWrappers.@declare_executable_product(llvm_sanstats)
+JLLWrappers.@declare_executable_product(llvm_split_file)
+JLLWrappers.@declare_executable_product(llvm_UnicodeNameMappingGenerator)
+JLLWrappers.@declare_executable_product(llvm_verify_uselistorder)
 JLLWrappers.@declare_executable_product(llvm_yaml2obj)
 JLLWrappers.@declare_executable_product(llvm_yaml_bench)
-JLLWrappers.@declare_executable_product(opt)
 function __init__()
     JLLWrappers.@generate_init_header(Zlib_jll, libLLVM_jll)
+    JLLWrappers.@init_executable_product(
+        llvm_bugpoint,
+        "tools\\bugpoint.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_count,
+        "tools\\count.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_diagtool,
+        "tools\\diagtool.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_FileCheck,
+        "tools\\FileCheck.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_find_all_symbols,
+        "tools\\find-all-symbols.exe",
+    )
+
     JLLWrappers.@init_executable_product(
         llc,
         "tools\\llc.exe",
@@ -106,21 +131,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         lli_child_target,
         "tools\\lli-child-target.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_FileCheck,
-        "tools\\FileCheck.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_PerfectShuffle,
-        "tools\\llvm-PerfectShuffle.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_UnicodeNameMappingGenerator,
-        "tools\\UnicodeNameMappingGenerator.exe",
     )
 
     JLLWrappers.@init_executable_product(
@@ -149,16 +159,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_bugpoint,
-        "tools\\bugpoint.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_c_test,
-        "tools\\llvm-c-test.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_cat,
         "tools\\llvm-cat.exe",
     )
@@ -169,13 +169,13 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_count,
-        "tools\\count.exe",
+        llvm_cov,
+        "tools\\llvm-cov.exe",
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_cov,
-        "tools\\llvm-cov.exe",
+        llvm_c_test,
+        "tools\\llvm-c-test.exe",
     )
 
     JLLWrappers.@init_executable_product(
@@ -206,11 +206,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_debuginfod_find,
         "tools\\llvm-debuginfod-find.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_diagtool,
-        "tools\\diagtool.exe",
     )
 
     JLLWrappers.@init_executable_product(
@@ -246,11 +241,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_extract,
         "tools\\llvm-extract.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_find_all_symbols,
-        "tools\\find-all-symbols.exe",
     )
 
     JLLWrappers.@init_executable_product(
@@ -329,11 +319,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_modularize,
-        "tools\\modularize.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_mt,
         "tools\\llvm-mt.exe",
     )
@@ -341,16 +326,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_nm,
         "tools\\llvm-nm.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_not,
-        "tools\\not.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_obj2yaml,
-        "tools\\obj2yaml.exe",
     )
 
     JLLWrappers.@init_executable_product(
@@ -379,8 +354,8 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_pp_trace,
-        "tools\\pp-trace.exe",
+        llvm_PerfectShuffle,
+        "tools\\llvm-PerfectShuffle.exe",
     )
 
     JLLWrappers.@init_executable_product(
@@ -429,16 +404,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_sancov,
-        "tools\\sancov.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_sanstats,
-        "tools\\sanstats.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_sim,
         "tools\\llvm-sim.exe",
     )
@@ -451,11 +416,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_split,
         "tools\\llvm-split.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_split_file,
-        "tools\\split-file.exe",
     )
 
     JLLWrappers.@init_executable_product(
@@ -499,11 +459,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_verify_uselistorder,
-        "tools\\verify-uselistorder.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_windres,
         "tools\\llvm-windres.exe",
     )
@@ -514,6 +469,56 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
+        llvm_modularize,
+        "tools\\modularize.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_not,
+        "tools\\not.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_obj2yaml,
+        "tools\\obj2yaml.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        opt,
+        "tools\\opt.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_pp_trace,
+        "tools\\pp-trace.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_sancov,
+        "tools\\sancov.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_sanstats,
+        "tools\\sanstats.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_split_file,
+        "tools\\split-file.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_UnicodeNameMappingGenerator,
+        "tools\\UnicodeNameMappingGenerator.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_verify_uselistorder,
+        "tools\\verify-uselistorder.exe",
+    )
+
+    JLLWrappers.@init_executable_product(
         llvm_yaml2obj,
         "tools\\yaml2obj.exe",
     )
@@ -521,11 +526,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_yaml_bench,
         "tools\\yaml-bench.exe",
-    )
-
-    JLLWrappers.@init_executable_product(
-        opt,
-        "tools\\opt.exe",
     )
 
     JLLWrappers.@generate_init_footer()

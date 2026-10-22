@@ -5,26 +5,26 @@ using Zlib_jll
 using Zstd_jll
 using libLLVM_jll
 JLLWrappers.@generate_wrapper_header("LLVM_utils_unified")
+JLLWrappers.@declare_executable_product(llvm_amdgpu_arch)
+JLLWrappers.@declare_executable_product(llvm_count)
+JLLWrappers.@declare_executable_product(llvm_diagtool)
+JLLWrappers.@declare_executable_product(llvm_FileCheck)
+JLLWrappers.@declare_executable_product(llvm_find_all_symbols)
 JLLWrappers.@declare_executable_product(llc)
 JLLWrappers.@declare_executable_product(lli)
 JLLWrappers.@declare_executable_product(lli_child_target)
 JLLWrappers.@declare_executable_product(llubi)
-JLLWrappers.@declare_executable_product(llvm_FileCheck)
-JLLWrappers.@declare_executable_product(llvm_PerfectShuffle)
-JLLWrappers.@declare_executable_product(llvm_UnicodeNameMappingGenerator)
 JLLWrappers.@declare_executable_product(llvm_addr2line)
-JLLWrappers.@declare_executable_product(llvm_amdgpu_arch)
 JLLWrappers.@declare_executable_product(llvm_ar)
 JLLWrappers.@declare_executable_product(llvm_as)
 JLLWrappers.@declare_executable_product(llvm_bcanalyzer)
 JLLWrappers.@declare_executable_product(llvm_bitcode_strip)
-JLLWrappers.@declare_executable_product(llvm_c_test)
 JLLWrappers.@declare_executable_product(llvm_cas)
 JLLWrappers.@declare_executable_product(llvm_cat)
 JLLWrappers.@declare_executable_product(llvm_cfi_verify)
 JLLWrappers.@declare_executable_product(llvm_cgdata)
-JLLWrappers.@declare_executable_product(llvm_count)
 JLLWrappers.@declare_executable_product(llvm_cov)
+JLLWrappers.@declare_executable_product(llvm_c_test)
 JLLWrappers.@declare_executable_product(llvm_ctxprof_util)
 JLLWrappers.@declare_executable_product(llvm_cvtres)
 JLLWrappers.@declare_executable_product(llvm_cxxdump)
@@ -33,18 +33,16 @@ JLLWrappers.@declare_executable_product(llvm_cxxmap)
 JLLWrappers.@declare_executable_product(llvm_debuginfo_analyzer)
 JLLWrappers.@declare_executable_product(llvm_debuginfod)
 JLLWrappers.@declare_executable_product(llvm_debuginfod_find)
-JLLWrappers.@declare_executable_product(llvm_diagtool)
 JLLWrappers.@declare_executable_product(llvm_diff)
 JLLWrappers.@declare_executable_product(llvm_dis)
 JLLWrappers.@declare_executable_product(llvm_dlltool)
 JLLWrappers.@declare_executable_product(llvm_dwarfdump)
 JLLWrappers.@declare_executable_product(llvm_dwarfutil)
 JLLWrappers.@declare_executable_product(llvm_dwp)
-JLLWrappers.@declare_executable_product(llvm_extract)
 JLLWrappers.@declare_executable_product(llvm_extract_bundle_entry)
-JLLWrappers.@declare_executable_product(llvm_find_all_symbols)
-JLLWrappers.@declare_executable_product(llvm_gpu_loader)
+JLLWrappers.@declare_executable_product(llvm_extract)
 JLLWrappers.@declare_executable_product(llvm_gsymutil)
+JLLWrappers.@declare_executable_product(llvm_gpu_loader)
 JLLWrappers.@declare_executable_product(llvm_ifs)
 JLLWrappers.@declare_executable_product(llvm_install_name_tool)
 JLLWrappers.@declare_executable_product(llvm_ir2vec)
@@ -61,20 +59,15 @@ JLLWrappers.@declare_executable_product(llvm_mca)
 JLLWrappers.@declare_executable_product(llvm_ml)
 JLLWrappers.@declare_executable_product(llvm_ml64)
 JLLWrappers.@declare_executable_product(llvm_modextract)
-JLLWrappers.@declare_executable_product(llvm_modularize)
 JLLWrappers.@declare_executable_product(llvm_nm)
-JLLWrappers.@declare_executable_product(llvm_not)
-JLLWrappers.@declare_executable_product(llvm_nvptx_arch)
-JLLWrappers.@declare_executable_product(llvm_obj2yaml)
 JLLWrappers.@declare_executable_product(llvm_objcopy)
 JLLWrappers.@declare_executable_product(llvm_objdump)
-JLLWrappers.@declare_executable_product(llvm_offload_arch)
 JLLWrappers.@declare_executable_product(llvm_offload_binary)
 JLLWrappers.@declare_executable_product(llvm_offload_wrapper)
 JLLWrappers.@declare_executable_product(llvm_opt_report)
 JLLWrappers.@declare_executable_product(llvm_otool)
 JLLWrappers.@declare_executable_product(llvm_pdbutil)
-JLLWrappers.@declare_executable_product(llvm_pp_trace)
+JLLWrappers.@declare_executable_product(llvm_PerfectShuffle)
 JLLWrappers.@declare_executable_product(llvm_profdata)
 JLLWrappers.@declare_executable_product(llvm_profgen)
 JLLWrappers.@declare_executable_product(llvm_ranlib)
@@ -83,15 +76,11 @@ JLLWrappers.@declare_executable_product(llvm_readelf)
 JLLWrappers.@declare_executable_product(llvm_readobj)
 JLLWrappers.@declare_executable_product(llvm_readtapi)
 JLLWrappers.@declare_executable_product(llvm_reduce)
-JLLWrappers.@declare_executable_product(llvm_reduce_chunk_list)
 JLLWrappers.@declare_executable_product(llvm_remarkutil)
 JLLWrappers.@declare_executable_product(llvm_rtdyld)
-JLLWrappers.@declare_executable_product(llvm_sancov)
-JLLWrappers.@declare_executable_product(llvm_sanstats)
 JLLWrappers.@declare_executable_product(llvm_sim)
 JLLWrappers.@declare_executable_product(llvm_size)
 JLLWrappers.@declare_executable_product(llvm_split)
-JLLWrappers.@declare_executable_product(llvm_split_file)
 JLLWrappers.@declare_executable_product(llvm_stress)
 JLLWrappers.@declare_executable_product(llvm_strings)
 JLLWrappers.@declare_executable_product(llvm_strip)
@@ -100,14 +89,50 @@ JLLWrappers.@declare_executable_product(llvm_tblgen)
 JLLWrappers.@declare_executable_product(llvm_test_mustache_spec)
 JLLWrappers.@declare_executable_product(llvm_tli_checker)
 JLLWrappers.@declare_executable_product(llvm_undname)
-JLLWrappers.@declare_executable_product(llvm_verify_uselistorder)
 JLLWrappers.@declare_executable_product(llvm_windres)
 JLLWrappers.@declare_executable_product(llvm_xray)
+JLLWrappers.@declare_executable_product(llvm_modularize)
+JLLWrappers.@declare_executable_product(llvm_not)
+JLLWrappers.@declare_executable_product(llvm_nvptx_arch)
+JLLWrappers.@declare_executable_product(llvm_obj2yaml)
+JLLWrappers.@declare_executable_product(llvm_offload_arch)
+JLLWrappers.@declare_executable_product(opt)
+JLLWrappers.@declare_executable_product(llvm_pp_trace)
+JLLWrappers.@declare_executable_product(llvm_reduce_chunk_list)
+JLLWrappers.@declare_executable_product(llvm_sancov)
+JLLWrappers.@declare_executable_product(llvm_sanstats)
+JLLWrappers.@declare_executable_product(llvm_split_file)
+JLLWrappers.@declare_executable_product(llvm_UnicodeNameMappingGenerator)
+JLLWrappers.@declare_executable_product(llvm_verify_uselistorder)
 JLLWrappers.@declare_executable_product(llvm_yaml2obj)
 JLLWrappers.@declare_executable_product(llvm_yaml_bench)
-JLLWrappers.@declare_executable_product(opt)
 function __init__()
     JLLWrappers.@generate_init_header(Zlib_jll, Zstd_jll, libLLVM_jll)
+    JLLWrappers.@init_executable_product(
+        llvm_amdgpu_arch,
+        "tools/amdgpu-arch",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_count,
+        "tools/count",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_diagtool,
+        "tools/diagtool",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_FileCheck,
+        "tools/FileCheck",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_find_all_symbols,
+        "tools/find-all-symbols",
+    )
+
     JLLWrappers.@init_executable_product(
         llc,
         "tools/llc",
@@ -129,28 +154,8 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_FileCheck,
-        "tools/FileCheck",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_PerfectShuffle,
-        "tools/llvm-PerfectShuffle",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_UnicodeNameMappingGenerator,
-        "tools/UnicodeNameMappingGenerator",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_addr2line,
         "tools/llvm-addr2line",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_amdgpu_arch,
-        "tools/amdgpu-arch",
     )
 
     JLLWrappers.@init_executable_product(
@@ -174,11 +179,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_c_test,
-        "tools/llvm-c-test",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_cas,
         "tools/llvm-cas",
     )
@@ -199,13 +199,13 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_count,
-        "tools/count",
+        llvm_cov,
+        "tools/llvm-cov",
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_cov,
-        "tools/llvm-cov",
+        llvm_c_test,
+        "tools/llvm-c-test",
     )
 
     JLLWrappers.@init_executable_product(
@@ -249,11 +249,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_diagtool,
-        "tools/diagtool",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_diff,
         "tools/llvm-diff",
     )
@@ -284,28 +279,23 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_extract,
-        "tools/llvm-extract",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_extract_bundle_entry,
         "tools/llvm-extract-bundle-entry",
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_find_all_symbols,
-        "tools/find-all-symbols",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_gpu_loader,
-        "tools/llvm-gpu-loader",
+        llvm_extract,
+        "tools/llvm-extract",
     )
 
     JLLWrappers.@init_executable_product(
         llvm_gsymutil,
         "tools/llvm-gsymutil",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_gpu_loader,
+        "tools/llvm-gpu-loader",
     )
 
     JLLWrappers.@init_executable_product(
@@ -389,28 +379,8 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_modularize,
-        "tools/modularize",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_nm,
         "tools/llvm-nm",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_not,
-        "tools/not",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_nvptx_arch,
-        "tools/nvptx-arch",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_obj2yaml,
-        "tools/obj2yaml",
     )
 
     JLLWrappers.@init_executable_product(
@@ -421,11 +391,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_objdump,
         "tools/llvm-objdump",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_offload_arch,
-        "tools/offload-arch",
     )
 
     JLLWrappers.@init_executable_product(
@@ -454,8 +419,8 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_pp_trace,
-        "tools/pp-trace",
+        llvm_PerfectShuffle,
+        "tools/llvm-PerfectShuffle",
     )
 
     JLLWrappers.@init_executable_product(
@@ -499,11 +464,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_reduce_chunk_list,
-        "tools/reduce-chunk-list",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_remarkutil,
         "tools/llvm-remarkutil",
     )
@@ -511,16 +471,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_rtdyld,
         "tools/llvm-rtdyld",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_sancov,
-        "tools/sancov",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_sanstats,
-        "tools/sanstats",
     )
 
     JLLWrappers.@init_executable_product(
@@ -536,11 +486,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_split,
         "tools/llvm-split",
-    )
-
-    JLLWrappers.@init_executable_product(
-        llvm_split_file,
-        "tools/split-file",
     )
 
     JLLWrappers.@init_executable_product(
@@ -584,11 +529,6 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
-        llvm_verify_uselistorder,
-        "tools/verify-uselistorder",
-    )
-
-    JLLWrappers.@init_executable_product(
         llvm_windres,
         "tools/llvm-windres",
     )
@@ -599,6 +539,71 @@ function __init__()
     )
 
     JLLWrappers.@init_executable_product(
+        llvm_modularize,
+        "tools/modularize",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_not,
+        "tools/not",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_nvptx_arch,
+        "tools/nvptx-arch",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_obj2yaml,
+        "tools/obj2yaml",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_offload_arch,
+        "tools/offload-arch",
+    )
+
+    JLLWrappers.@init_executable_product(
+        opt,
+        "tools/opt",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_pp_trace,
+        "tools/pp-trace",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_reduce_chunk_list,
+        "tools/reduce-chunk-list",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_sancov,
+        "tools/sancov",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_sanstats,
+        "tools/sanstats",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_split_file,
+        "tools/split-file",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_UnicodeNameMappingGenerator,
+        "tools/UnicodeNameMappingGenerator",
+    )
+
+    JLLWrappers.@init_executable_product(
+        llvm_verify_uselistorder,
+        "tools/verify-uselistorder",
+    )
+
+    JLLWrappers.@init_executable_product(
         llvm_yaml2obj,
         "tools/yaml2obj",
     )
@@ -606,11 +611,6 @@ function __init__()
     JLLWrappers.@init_executable_product(
         llvm_yaml_bench,
         "tools/yaml-bench",
-    )
-
-    JLLWrappers.@init_executable_product(
-        opt,
-        "tools/opt",
     )
 
     JLLWrappers.@generate_init_footer()
